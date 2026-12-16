@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salesforce–Pinterest Data Cloud Integration</title>
+  <style>
+    body{font-family:Arial,sans-serif;line-height:1.65;max-width:850px;margin:48px auto;padding:0 22px;color:#242424}
+    header{padding:34px 30px;background:#f7f5f2;border-radius:16px;margin-bottom:28px}
+    h1{line-height:1.2;margin-top:0} h2{margin-top:34px}
+    .tag{display:inline-block;background:#e9e3dc;padding:5px 11px;border-radius:20px;font-size:13px;margin:3px}
+    footer{border-top:1px solid #ddd;margin-top:40px;padding-top:18px;color:#666;font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="tag">Learning project</span><span class="tag">Salesforce Data Cloud</span><span class="tag">Pinterest API</span>
+    <h1>Salesforce–Pinterest Data Cloud Integration</h1>
+    <p>A learning project exploring how an authorized Pinterest account can connect with Salesforce Data Cloud using Pinterest APIs and OAuth 2.0 authentication.</p>
+  </header>
+
+  <main>
+    <h2>Project overview</h2>
+    <p>This project explores the configuration of a secure connection between Pinterest and Salesforce Data Cloud. The goal is to understand the integration flow, authenticate with Pinterest using OAuth 2.0, and make permitted Pinterest data available to Salesforce Data Cloud for learning and evaluation.</p>
+
+    <h2>How it works</h2>
+    <ol>
+      <li>An app is registered with Pinterest's Developer Platform.</li>
+      <li>The account owner authorizes access through Pinterest's OAuth consent process.</li>
+      <li>Salesforce stores the authentication configuration using an Authentication Provider, External Credential, Principal, and Named Credential.</li>
+      <li>Salesforce Data Cloud uses the configured connection to access data allowed by the granted permissions.</li>
+    </ol>
+
+    <h2>Data use</h2>
+    <p>This project is intended for learning and integration testing. It will access only data made available by Pinterest's API and authorized by the Pinterest account owner. Data will not be sold or used for advertising. No access beyond the permissions granted by the account owner is intended.</p>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <p>This is a learning project. Any Pinterest data accessed through the integration is used only to evaluate the Salesforce–Pinterest connection and related Data Cloud capabilities.</p>
+    <ul>
+      <li><strong>Data collected:</strong> Only data returned by Pinterest APIs within the permissions explicitly authorized by the account owner.</li>
+      <li><strong>Purpose:</strong> Integration testing, learning, and evaluation of Salesforce Data Cloud capabilities.</li>
+      <li><strong>Sharing:</strong> Data is not sold, rented, or shared with third parties for their own purposes.</li>
+      <li><strong>Security:</strong> OAuth credentials and tokens should be stored in Salesforce's credential-management features and not exposed in public code or documentation.</li>
+      <li><strong>Retention and deletion:</strong> Test data should be retained only as long as needed for the learning project and deleted when no longer required. The account owner may revoke Pinterest access through their Pinterest account settings.</li>
+      <li><strong>Contact:</strong> For questions about this learning project, contact the project owner through the contact details provided with the app submission.</li>
+    </ul>
+    <p><em>Note: Update this policy to reflect your actual data handling, storage, retention, and contact details before publishing or submitting it to Pinterest. Do not claim practices you do not follow.</em></p>
+  </main>
+  <footer>Salesforce–Pinterest integration learning project.</footer>
+</body>
+</html>
